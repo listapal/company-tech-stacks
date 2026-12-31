@@ -1,9 +1,14 @@
 # Companies that use Snowflake
 
-We found 1,468 companies that use Snowflake. Here are 50 of them, collected on 29 December 2026.
+We found 1,468 companies that use Snowflake. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|
+| inovex GmbH | [inovex.de](https://inovex.de) | IT services | Germany | [Senior Technical Data & AI Consultant*](https://inovex.recruitee.com/o/senior-technical-data-und-ai-consultant), domain records |
+| Nous | [nous.co](https://nous.co) | Consumer goods | United Kingdom | [Product Engineer (all levels)](https://jobs.ashbyhq.com/nous/c4e7fba2-b3bf-460f-8389-cddb7e8182f9), domain records |
+| LendingTree | [lendingtree.com](https://lendingtree.com) | Banking and finance | United States | [Data Scientist, Insurance](https://job-boards.greenhouse.io/lendingtree/jobs/8448311), domain records |
+| Yext | [yext.com](https://yext.com) | Software | United States | [Security Data Engineer](https://job-boards.greenhouse.io/yext/jobs/8476900), domain records |
+| Aimpoint Digital | [aimpointdigital.com](https://aimpointdigital.com) | IT services | United States | [Snowflake Solutions Architect, Pre-Sales](https://aimpoint-digital.breezy.hr/p/05a2136ca7ff-snowflake-solutions-architect-pre-sales), domain records |
 | Tiger Analytics Inc. | [tigeranalytics.com](https://tigeranalytics.com) | Software | United States | [Power BI Architect](https://apply.workable.com/j/A7553985D5) |
 | Capgemini | [capgemini.com](https://capgemini.com) | IT services | India | [FBS - Data Engineer - SQL and Snowflake](https://apply.workable.com/j/9EDA5273C3) |
 | Databricks | [databricks.com](https://databricks.com) | Software | United States | [Specialist Solutions Architect (Data Warehousing)](https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002) |
@@ -49,11 +54,6 @@ We found 1,468 companies that use Snowflake. Here are 50 of them, collected on 2
 | SpaceX | [spacex.com](https://spacex.com) | Aerospace and defense | United States | [Regional Partner Account Manager, DACH](https://job-boards.greenhouse.io/spacexglobal/jobs/8962898002) |
 | Stripe | [stripe.com](https://stripe.com) | Banking and finance | United States | [Accounts Receivable Analyst](https://stripe.com/jobs/search?gh_jid=8375966) |
 | act digital | [alter-solutions.com](https://alter-solutions.com) | Software | Poland | [Expert SQL / Snowflake](https://jobs.smartrecruiters.com/AlterSolutions/744000088304995) |
-| Scale AI | [scale.com](https://scale.com) | Software | United States | [Revenue Operations Manager](https://job-boards.greenhouse.io/scaleai/jobs/4740043005) |
-| Alan | [alan.com](https://alan.com) | Insurance | France | [Data Engineer](https://jobs.ashbyhq.com/alan/4fc680ff-7972-4540-92b2-5886cb531003) |
-| Red Bull | [redbull.com](https://redbull.com) | Media and entertainment | United States | domain records |
-| Trace3 | [trace3.com](https://trace3.com) | Software | United States | [Regional Sr. Solutions Architect (AI)](https://job-boards.greenhouse.io/trace3/jobs/8512037?gh_jid=8512037) |
-| TEGNA Inc. | [tegna.com](https://tegna.com) | Marketing and advertising | United States | [Digital Inventory Analyst](https://boards.greenhouse.io/tegnainc/jobs/5293852007?gh_jid=5293852007) |
 
 [See more of them, with open jobs and filters](https://listapal.pages.dev/companies-using/snowflake)
 

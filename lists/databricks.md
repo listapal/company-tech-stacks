@@ -1,6 +1,6 @@
 # Companies that use Databricks
 
-We found 1,090 companies that use Databricks. Here are 50 of them, collected on 29 December 2026.
+We found 1,090 companies that use Databricks. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|

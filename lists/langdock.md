@@ -1,6 +1,6 @@
 # Companies that use Langdock
 
-We found 98 companies that use Langdock. Here are 50 of them, collected on 29 December 2026.
+We found 98 companies that use Langdock. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|

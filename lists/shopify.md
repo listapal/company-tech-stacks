@@ -1,59 +1,59 @@
 # Companies that use Shopify
 
-We found 1,255 companies that use Shopify. Here are 50 of them, collected on 29 December 2026.
+We found 1,255 companies that use Shopify. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|
-| WPP | [wpp.com](https://wpp.com) | Software | India | [Optimizely Technical Architect PL](https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8998671002) |
-| Stripe | [stripe.com](https://stripe.com) | Banking and finance | United States | [Enterprise Account Executive: Platforms (Hunter) - French Speaking](https://stripe.com/jobs/search?gh_jid=8485428) |
-| Sanity | [sanity.io](https://sanity.io) | Software | United States | [Senior Software Engineer, Marketing Systems](https://jobs.ashbyhq.com/sanity/bb516339-a870-46ea-8bce-5a465774e945) |
-| Bask Health | [bask.health](https://bask.health) | Software | United States | [Account Executive, Commercial](https://apply.workable.com/j/BA8189013B) |
-| Sweat Pants Agency | [sweatpantsagency.com](https://sweatpantsagency.com) | Marketing and advertising | Canada | [PPC Marketing Specialist (Remote)](https://apply.workable.com/j/3F219A5E4F) |
-| Base.com | [base.com](https://base.com) | Logistics and transport | Poland | [Implementation Specialist (Greece)](https://apply.workable.com/j/9EAC5698C6) |
-| Warp | [warp.co](https://warp.co) | Software | United States | [Customer Activations Manager](https://jobs.ashbyhq.com/warp/35e9e1d7-ebf9-4a4d-bda8-ea2328a1a8a1) |
-| impact.com | [impact.com](https://impact.com) | Software | United States | [Affiliate Retail Media Growth Manager](https://job-boards.greenhouse.io/impact/jobs/8721350002) |
-| Nash | [nash.ai](https://nash.ai) | Logistics and transport | United States | [Head of Strategic Partnerships](https://jobs.ashbyhq.com/Nash/c3bcb8ae-7506-4808-ab59-165630a4858d) |
-| YugabyteDB | [yugabyte.com](https://yugabyte.com) | Software | United States | [Applied AI Engineer](https://job-boards.greenhouse.io/yugabyte/jobs/4738153006) |
-| Float | [floatfinancial.com](https://floatfinancial.com) | Banking and finance | Canada | [Internship Program](https://jobs.ashbyhq.com/Float/0b14d440-6cfa-4d26-bf03-dbc303264fa4) |
-| Reacher | [reacherapp.com](https://reacherapp.com) | Software | United States | [Senior Marketing Manager](https://jobs.ashbyhq.com/reacher/48073bcf-884f-4f74-8951-ebabd8b21f04) |
-| Fanatics Collectibles | [fanaticsinc.com](https://fanaticsinc.com) | Games | United States | [Data Engineer II](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4414214009) |
-| Red Bull | [redbull.com](https://redbull.com) | Media and entertainment | United States | domain records |
-| Oldcastle BuildingEnvelope | [obe.com](https://obe.com) | Construction and trades | United States | [Director, Digital Marketing & E-Commerce](https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4281012009) |
-| Klaviyo | [klaviyo.com](https://klaviyo.com) | Software | United States | [Commercial Sales Manager, Greater China](https://www.klaviyo.com/careers/jobs/8215629003?gh_jid=8215629003) |
-| Power Digital | [powerdigitalmarketing.com](https://powerdigitalmarketing.com) | Marketing and advertising | United States | [Lifecycle Marketing Account Director](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5335674007) |
-| Truelogic | [truelogic.io](https://truelogic.io) | Software | Colombia | [Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Braz](https://jobs.ashbyhq.com/truelogic/e928907d-69a0-4d71-85a7-f92c7b422063) |
-| Palantir Technologies | [palantir.com](https://palantir.com) | Software | United States | domain records |
-| ALO | [aloyoga.com](https://aloyoga.com) | Beauty and fitness | United States | [Asset Protection Specialist, Retail - Yorkdale](https://boards.greenhouse.io/aloyoga/jobs/6285858004?gh_jid=6285858004) |
-| Riot Games | [riotgames.com](https://riotgames.com) | Games | United States | domain records |
-| Nintendo | [nintendo.com](https://nintendo.com) | Media and entertainment | United States | [Online Catalog & Commerce Specialist](https://careers.nintendo.com/?gh_jid=4435572009) |
-| Formlabs | [formlabs.com](https://formlabs.com) | Manufacturing | United States | [Senior Growth Marketing Manager](https://careers.formlabs.com/job/8508401/apply/?gh_jid=8508401) |
-| Rehire | [rehiresolutions.com](https://rehiresolutions.com) | HR and staffing | Argentina | [Asistente Comercial / Sales Closer B2B – Fitness & Wellness](https://jobs.ashbyhq.com/rehire/dae77f15-f8e0-4868-9eb7-bb1f26a55240) |
-| thermondo | [thermondo.de](https://thermondo.de) | Construction and trades | Germany | domain records |
-| Hevo Data | [hevodata.com](https://hevodata.com) | Software | India | [Director of Growth Marketing](https://jobs.lever.co/hevodata/e240798e-60ac-46f8-a8cf-6f443c61eb07) |
-| Fashion Nova | [fashionnova.com](https://fashionnova.com) | Consumer goods | United States | [Software Engineer II](https://job-boards.greenhouse.io/fashionnova/jobs/8401095) |
-| Conversion | [conversion.ai](https://conversion.ai) | Software | United States | [Deployment Success Manager](https://jobs.ashbyhq.com/conversion/5976c6a4-e9a1-49f2-bc72-2559b25a8a2a) |
-| Braze | [braze.com](https://braze.com) | Software | United States | [Senior Software Engineer I, Product Partnerships](https://job-boards.greenhouse.io/braze/jobs/8473586) |
-| Hunt St | [huntst.com](https://huntst.com) | HR and staffing | Philippines | [AU Google Ads Specialist (Conversion Tracking & Optimisation) (018-144](https://apply.workable.com/j/3AAADA6336) |
-| Thuma | [thuma.co](https://thuma.co) | Consumer goods | United States | [Associate Store Manager](https://jobs.lever.co/thuma/9bb9ab5c-379b-4330-9dad-119e0ccfa5a5) |
-| Emma – The Sleep Company | [emma-sleep.com](https://emma-sleep.com) | Consumer goods | Germany | [Ecommerce Manager](https://jobs.lever.co/emma-sleep/da3ee7d2-17f8-49f6-b90c-845b4b9843fa) |
-| Mach Industries | [machindustries.com](https://machindustries.com) | Aerospace and defense | United States | domain records |
-| Humaans | [humaans.io](https://humaans.io) | Software | United Kingdom | [Product Manager](https://jobs.ashbyhq.com/humaans/776be8e1-3cfc-4928-a330-08869533acaf) |
-| valantic Digital Finance: Consultant, Manager, Solution Engineer | [valantic.com](https://valantic.com) | Consulting and services | Germany | [Delivery Lead](https://werkenbijvalantic.nl/o/delivery-lead) |
-| Convera | [convera.com](https://convera.com) | Banking and finance | India | domain records |
-| Stanley | [stanley1913.com](https://stanley1913.com) | Retail and e-commerce | United States | [Lifecycle Marketing Specialist](https://job-boards.greenhouse.io/stanley1913-us/jobs/5471660008) |
-| Satellite Office | [satelliteoffice.com](https://satelliteoffice.com) | Aerospace and defense | Philippines | [Shopify Plus Developer](https://satelliteoffice-1742766257.teamtailor.com/jobs/8908122-shopify-plus-developer) |
-| DEPT | [deptagency.com](https://deptagency.com) | Software | United States | [Head of Tech Partner Growth](https://job-boards.greenhouse.io/dept/jobs/8446235) |
-| Creative Chaos | [creativechaos.co](https://creativechaos.co) | Software | Pakistan | [Head of Inventory Finance & Purchasing](https://apply.workable.com/j/AE75DC36C6) |
-| PRISM+ | [prismplus.sg](https://prismplus.sg) | Retail and e-commerce | Malaysia | [Performance Marketing Specialist](https://apply.workable.com/j/8886FDDB23) |
-| Monumental | [monumental.co](https://monumental.co) | Construction and trades | Netherlands | [Software Engineer, Generalist](https://jobs.ashbyhq.com/monumental/06d447db-9dd6-412e-881e-1b4914bfb0a3) |
-| MacDonald-Miller Facility Solutions | [macmiller.com](https://macmiller.com) | Construction and trades | United States | domain records |
-| VTEX | [vtex.com](https://vtex.com) | Software | Brazil | [Lead Field Marketing Specialist - Business Development (B2B)](https://job-boards.greenhouse.io/vtex/jobs/6249872004) |
-| Supabase | [supabase.com](https://supabase.com) | Software |  | domain records |
-| Red Ventures | [redventures.com](https://redventures.com) | Banking and finance | United States | domain records |
-| Rockstar | [tryrockstar.com](https://tryrockstar.com) | HR and staffing | United States | [Head of Affiliate and Partnerships](https://apply.workable.com/j/BFBDC7148C) |
-| Natuvion GmbH | [natuvion.com](https://natuvion.com) | IT services | Germany | [Minijob - Lagerverwaltung (m/w/d)](https://natuvion.recruitee.com/o/minijob-lagerverwaltung-mwd-1) |
-| Tempo | [tempo.xyz](https://tempo.xyz) | Crypto | United States | [Legal & Compliance Operations](https://jobs.ashbyhq.com/tempo-xyz/2e5a40a3-17f8-4c78-8a40-ad7fa2728e8a) |
-| Koch-Chemie GmbH | [koch-chemie.com](https://koch-chemie.com) | Automotive |  | [Mitarbeitender Product Data Management (m/w/x)](https://kcx.jobs.personio.de/job/2909972) |
+| ALO | [aloyoga.com](https://aloyoga.com) | Beauty and fitness | United States | [Asset Protection Specialist, Retail - Yorkdale](https://boards.greenhouse.io/aloyoga/jobs/6285858004?gh_jid=6285858004), website, domain records |
+| Thuma | [thuma.co](https://thuma.co) | Consumer goods | United States | [Associate Store Manager](https://jobs.lever.co/thuma/9bb9ab5c-379b-4330-9dad-119e0ccfa5a5), website, domain records |
+| Emma – The Sleep Company | [emma-sleep.com](https://emma-sleep.com) | Consumer goods | Germany | [Ecommerce Manager](https://jobs.lever.co/emma-sleep/da3ee7d2-17f8-49f6-b90c-845b4b9843fa), website, domain records |
+| Stanley | [stanley1913.com](https://stanley1913.com) | Retail and e-commerce | United States | [Lifecycle Marketing Specialist](https://job-boards.greenhouse.io/stanley1913-us/jobs/5471660008), website, domain records |
+| PRISM+ | [prismplus.sg](https://prismplus.sg) | Retail and e-commerce | Malaysia | [Performance Marketing Specialist](https://apply.workable.com/j/8886FDDB23), website, domain records |
+| APM Monaco | [apm.mc](https://apm.mc) | Consumer goods | Hong Kong | [Senior E-commerce Product Owner](https://apply.workable.com/j/A3FF8236BC), website, domain records |
+| Fleek | [joinfleek.com](https://joinfleek.com) | Retail and e-commerce | United Kingdom | [GTM Engineer](https://jobs.ashbyhq.com/fleek/6f6a064f-a23e-4e04-8e63-8fc0810460a5), website, domain records |
+| Kinder's | [kinders.com](https://kinders.com) | Restaurants and food service | United States | [Senior Manager, Content & Digital Marketing](https://job-boards.greenhouse.io/kinders/jobs/5440506008), website, domain records |
+| Rothy's | [rothys.com](https://rothys.com) | Consumer goods | United States | [Senior Manager, Ecommerce](https://jobs.ashbyhq.com/Rothys/e8092941-707f-47b5-977a-f9c0a78d6969), website, domain records |
+| Plaud | [plaud.ai](https://plaud.ai) | Software | United States | [Netsuite-System Expert](https://jobs.ashbyhq.com/Plaud/4a2dedb1-7bd6-40c3-854f-2e172bfbffde), website, domain records |
+| Hourglass Cosmetics | [hourglasscosmetics.com](https://hourglasscosmetics.com) | Beauty and fitness | United States | [Manager, CRM](https://www.hourglasscosmetics.com/pages/careers?gh_jid=9002875002), website, domain records |
+| Dutch | [dutch.com](https://dutch.com) | Health care | United States | [IT & Security Lead](https://jobs.lever.co/dutch/a676fb12-7f51-4214-96b2-47c724a6e2bc), website, domain records |
+| TEVEO GmbH | [teveo.com](https://teveo.com) | Consumer goods |  | [Technical Product Owner – Shopify & Partner Commerce (m/w/d)](https://teveo-gmbh.jobs.personio.de/job/2942413), website, domain records |
+| BRUNT Workwear | [bruntworkwear.com](https://bruntworkwear.com) | Consumer goods | United States | [Partner Services Representative](https://boards.greenhouse.io/bruntworkwear/jobs/4737888006?gh_jid=4737888006), website, domain records |
+| Dr. Squatch | [drsquatch.com](https://drsquatch.com) | Beauty and fitness | United States | [Associate Director, Cybersecurity, Privacy & IT](https://job-boards.greenhouse.io/drsquatch/jobs/6208709004), website, domain records |
+| TOTEME | [toteme.com](https://toteme.com) | Retail and e-commerce | United States | [Senior Client Relations Advisor](https://toteme.teamtailor.com/jobs/8792979-senior-client-relations-advisor), website, domain records |
+| Astrid & Miyu | [astridandmiyu.com](https://astridandmiyu.com) | Consumer goods | United Kingdom | [Retail Operations Coordinator](https://astridmiyu.teamtailor.com/jobs/8708081-retail-operations-coordinator), website, domain records |
+| Greenworks | [greenworkstools.com](https://greenworkstools.com) | Retail and e-commerce | United States | [eCommerce Account Manager, GWT.com & Social Commerce](https://job-boards.greenhouse.io/greenworkssunriseglobalmarketing/jobs/6222444004), website, domain records |
+| Parachute | [parachutehome.com](https://parachutehome.com) | Logistics and transport | United States | [Director of Logistics & Fulfillment](https://job-boards.greenhouse.io/parachutehome/jobs/8986259002), website, domain records |
+| Puffco | [puffco.com](https://puffco.com) | Retail and e-commerce | United States | [Data Engineer](https://job-boards.greenhouse.io/puffco/jobs/4733119006), website, domain records |
+| Vetain GmbH | [vetain.de](https://vetain.de) | Consumer goods | Germany | [Bilanzbuchhalter (m/w/d)](https://vetain.jobs.personio.de/job/2897229), website, domain records |
+| Margaux | [margauxny.com](https://margauxny.com) | Consumer goods | United States | [Store Manager, Dallas](https://job-boards.greenhouse.io/margaux/jobs/5485915008), website, domain records |
+| Edurino GmbH | [edurino.com](https://edurino.com) | Software | Germany | [Junior E-Commerce Manager (m/w/d) - Fokus Webshop](https://edurino.jobs.personio.de/job/2947245), website, domain records |
+| BIOptimizers | [bioptimizers.com](https://bioptimizers.com) | Consumer goods | United States | [Manager, Influencer & Creator Programs](https://jobs.ashbyhq.com/BIOptimizers/8a627c95-b3fa-4b22-ba30-e6fc673a1d73), website, domain records |
+| Uproot Clean | [uprootclean.com](https://uprootclean.com) | Consumer goods | United States | [Senior Customer Experience Associate](https://jobs.ashbyhq.com/uprootclean/ce505c05-c7ba-4e7b-b581-9e859bdf8088), website, domain records |
+| Ruggable | [ruggable.com](https://ruggable.com) | Logistics and transport | United States | [Senior Manager, Lifecycle Marketing, EU & UK](https://job-boards.greenhouse.io/ruggable/jobs/8234680003), website, domain records |
+| VIVI MARI GmbH | [vivimari.com](https://vivimari.com) | Consumer goods | Germany | [Senior Retention Marketing Manager:in (d/m/w)](https://vivimari.jobs.personio.de/job/2867308), website, domain records |
+| Dollar Shave Club | [dollarshaveclub.com](https://dollarshaveclub.com) | Beauty and fitness | United States | [VP, Digital Products and Technology](https://job-boards.greenhouse.io/dollarshaveclub/jobs/4728944006), website, domain records |
+| Pair Eyewear, Inc. | [paireyewear.com](https://paireyewear.com) | Consumer goods | United States | [Sales Operations Manager, Wholesale](https://jobs.ashbyhq.com/paireyewear/4819b46b-9bd9-4104-97d1-1cc1a9b77974), website, domain records |
+| Sleep Doctor | [sleepdoctor.com](https://sleepdoctor.com) | Health care |  | [Director of Product Patient Journey (CONTRACT)](https://job-boards.greenhouse.io/sleepdoctor/jobs/8045747003), website, domain records |
+| Chomps | [chomps.com](https://chomps.com) | Restaurants and food service |  | [Senior Manager, AR Accounting](https://job-boards.greenhouse.io/chompscareers/jobs/5324837007), website, domain records |
+| Purish GmbH | [purish.com](https://purish.com) | Beauty and fitness | Germany | [B2B Acquisition // Sales Manager*in (all genders)](https://purish.jobs.personio.de/job/1899122), website, domain records |
+| Simplistic, LLC | [simplistic.com](https://simplistic.com) | Retail and e-commerce | United States | [Director of Partnerships](https://simplistic.com/pages/careers?gh_jid=4755839005), website, domain records |
+| YugabyteDB | [yugabyte.com](https://yugabyte.com) | Software | United States | [Applied AI Engineer](https://job-boards.greenhouse.io/yugabyte/jobs/4738153006), domain records |
+| Formlabs | [formlabs.com](https://formlabs.com) | Manufacturing | United States | [Senior Growth Marketing Manager](https://careers.formlabs.com/job/8508401/apply/?gh_jid=8508401), domain records |
+| Fashion Nova | [fashionnova.com](https://fashionnova.com) | Consumer goods | United States | [Software Engineer II](https://job-boards.greenhouse.io/fashionnova/jobs/8401095), website |
+| valantic Digital Finance: Consultant, Manager, Solution Engineer | [valantic.com](https://valantic.com) | Consulting and services | Germany | [Delivery Lead](https://werkenbijvalantic.nl/o/delivery-lead), domain records |
+| Darkroom | [darkroomagency.com](https://darkroomagency.com) | Marketing and advertising | United States | [Director of Commerce](https://jobs.ashbyhq.com/darkroom/f2c13c18-9ba6-421d-a030-737802aa0484), domain records |
+| Million Dollar Baby Co. | [milliondollarbabyco.com](https://milliondollarbabyco.com) | Consumer goods | United States | [Director of DTC](https://job-boards.greenhouse.io/milliondollarbabyco/jobs/5508264008), domain records |
+| tarte cosmetics | [tartecosmetics.com](https://tartecosmetics.com) | Beauty and fitness | United States | [Shopify Developer](https://apply.workable.com/j/D04EA8D8C6), website |
+| COBS Bread | [cobsbread.com](https://cobsbread.com) | Restaurants and food service | Canada | website, domain records |
+| European Wax Center | [waxcenter.com](https://waxcenter.com) | Beauty and fitness | United States | website, domain records |
+| Reitmans (Canada) Ltée/Ltd | [reitmans.com](https://reitmans.com) | Consumer goods | Canada | website, domain records |
+| gorjana | [gorjana.com](https://gorjana.com) | Retail and e-commerce | United States | website, domain records |
+| Sports Basement | [sportsbasement.com](https://sportsbasement.com) | Consumer goods | United States | website, domain records |
+| Babylist | [babylist.com](https://babylist.com) | Retail and e-commerce | United States | [Staff Machine Learning Engineer](https://job-boards.greenhouse.io/babylist/jobs/6215630004), domain records |
+| Sapiom | [sapiom.ai](https://sapiom.ai) | Banking and finance | United States | [Technical Recruiter](https://jobs.ashbyhq.com/sapiom/0b2e0beb-1fe1-47b8-87f6-dd3d71f20e99), domain records |
+| Rowan | [heyrowan.com](https://heyrowan.com) | Health care | United States | [Integrated Marketing Analyst](https://jobs.lever.co/heyrowan/7c267ac9-3f35-49d1-a021-9e892134dd83), website |
+| Away | [awaytravel.com](https://awaytravel.com) | Hotels and travel | United States | website, domain records |
+| Pammys (dieseo GmbH) | [pammys.com](https://pammys.com) | Retail and e-commerce | Germany | [AI & Automation Manager (m/w/d)](https://dieseo-gmbh.jobs.personio.de/job/2886773), website |
 
 [See more of them, with open jobs and filters](https://listapal.pages.dev/companies-using/shopify)
 

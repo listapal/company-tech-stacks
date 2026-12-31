@@ -1,9 +1,10 @@
 # Companies that use Workday
 
-We found 694 companies that use Workday. Here are 50 of them, collected on 29 December 2026.
+We found 694 companies that use Workday. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|
+| Success Academy Charter Schools | [successacademies.org](https://successacademies.org) | Education | United States | [Senior Payroll Specialist](https://job-boards.greenhouse.io/successacademycharterschool/jobs/5471481008), domain records |
 | WPP | [wpp.com](https://wpp.com) | Software | India | [Workday Reporting Lead (12-month Daily Rate Contract UK or EU Candidat](https://job-boards.greenhouse.io/wpp/jobs/8986418002) |
 | Everpure | [purestorage.com](https://purestorage.com) | Software | United States | [People & Occupational Health Specialist](https://job-boards.greenhouse.io/purestorage/jobs/8487199) |
 | Celonis | [celonis.com](https://celonis.com) | Software | Germany | [Senior Digital Transformation & Process Optimisation Consultant - Poli](https://job-boards.greenhouse.io/celonis/jobs/8243582003?gh_jid=8243582003) |
@@ -25,15 +26,14 @@ We found 694 companies that use Workday. Here are 50 of them, collected on 29 De
 | Fanatics Collectibles | [fanaticsinc.com](https://fanaticsinc.com) | Games | United States | [People and Workplace Lead](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4456687009) |
 | Samsung | [samsung.com](https://samsung.com) | Media and entertainment | United States | [Talent Acquisition Coordinator (Contract)](https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8997663002) |
 | Capgemini | [capgemini.com](https://capgemini.com) | IT services | India | [FBS Recruiter](https://apply.workable.com/j/53236B3F97) |
-| Success Academy Charter Schools | [successacademies.org](https://successacademies.org) | Education | United States | [Senior Payroll Specialist](https://job-boards.greenhouse.io/successacademycharterschool/jobs/5471481008) |
 | Applied Intuition | [appliedintuition.com](https://appliedintuition.com) | Construction and trades | United States | [Senior Accounts Payable Manager](https://jobs.ashbyhq.com/applied/46086d23-d03e-438d-a037-df8ac81b55b5) |
 | GuidePoint Security | [guidepointsecurity.com](https://guidepointsecurity.com) | Cybersecurity | United States | [SailPoint Engineer (IIQ/ISC) - (Remote in the US)](https://boards.greenhouse.io/guidepointsecurity/jobs/6210507004?gh_jid=6210507004) |
 | Tessera Labs | [tesseralabs.ai](https://tesseralabs.ai) | Software | United States | [SAP Order to Cash (OTC) Architect](https://jobs.ashbyhq.com/tessera-labs/99dc759d-f592-4e84-b9e5-fc13f0a51395) |
 | Tiger Analytics Inc. | [tigeranalytics.com](https://tigeranalytics.com) | Software | United States | [Senior Network/Operations - DevOps Engineer](https://apply.workable.com/j/6B0535FB0D) |
 | Brillio | [brillio.com](https://brillio.com) | Software | India | [Tech Specialist, Systems & Storage - R01559035](https://jobs.lever.co/brillio-2/496ae7a0-f985-4db4-895d-8b5d241cb967) |
+| Lambda | [lambda.ai](https://lambda.ai) | Software | United States | [People Data & Insights Analyst](https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4) |
 | MongoDB | [mongodb.com](https://mongodb.com) | Software | United States | [Compensation Program Manager](https://www.mongodb.com/careers/job/?gh_jid=8418031) |
 | Lucid Motors | [lucidmotors.com](https://lucidmotors.com) | Automotive | United States | [Intern, Associate HR Systems Functional Analyst, Summer 2027](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
-| Lambda | [lambda.ai](https://lambda.ai) | Software | United States | [People Data & Insights Analyst](https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4) |
 | GitLab | [gitlab.com](https://gitlab.com) | Software | United States | [Senior Automation Engineer, IT](https://job-boards.greenhouse.io/gitlab/jobs/8974523002) |
 | Riot Games | [riotgames.com](https://riotgames.com) | Games | United States | [Staff Software Engineer (AI), HR Systems](https://www.riotgames.com/en/work-with-us/job/8248055?gh_jid=8248055) |
 | Monks | [monks.com](https://monks.com) | Software | United States | [Payroll Analyst](https://www.monks.com/careers/6292115004/job?gh_jid=6292115004) |

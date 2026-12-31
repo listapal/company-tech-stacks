@@ -1,6 +1,6 @@
 # Companies that use Mistral AI
 
-We found 95 companies that use Mistral AI. Here are 50 of them, collected on 29 December 2026.
+We found 95 companies that use Mistral AI. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|

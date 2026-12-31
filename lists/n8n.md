@@ -1,6 +1,6 @@
 # Companies that use n8n
 
-We found 546 companies that use n8n. Here are 50 of them, collected on 29 December 2026.
+We found 546 companies that use n8n. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|
@@ -10,8 +10,8 @@ We found 546 companies that use n8n. Here are 50 of them, collected on 29 Decemb
 | Bask Health | [bask.health](https://bask.health) | Software | United States | [Senior Pharmacy Process & Automation Engineer](https://apply.workable.com/j/B1CEA7AE58) |
 | monday.com | [monday.com](https://monday.com) | Software | Israel | [Lead, Strategy & Ops, Revenue Growth](https://jobs.ashbyhq.com/monday.com/25ffc024-409c-4329-b947-aa9289f950eb) |
 | Fanatics Collectibles | [fanaticsinc.com](https://fanaticsinc.com) | Games | United States | [Generative Video Specialist, AI - UK](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4559738009) |
-| Pennylane SAS | [pennylane.com](https://pennylane.com) | Software | France | [Legal Ops](https://jobs.ashbyhq.com/pennylane/51120f25-71d5-429c-b681-79258829f7ac) |
 | Fanatics Commerce | [fanatics.com](https://fanatics.com) | Consumer goods | United States | [Staff Security Engineer (Perimeter Security)](https://job-boards.greenhouse.io/fanaticscommerce/jobs/4510368009) |
+| Pennylane SAS | [pennylane.com](https://pennylane.com) | Software | France | [Legal Ops](https://jobs.ashbyhq.com/pennylane/51120f25-71d5-429c-b681-79258829f7ac) |
 | Flexport | [flexport.com](https://flexport.com) | Logistics and transport | United States | [Trade Advisory Associate](https://job-boards.greenhouse.io/flexport/jobs/8385664) |
 | Pigment | [pigment.com](https://pigment.com) | Software | France | [GTM Systems Engineer (Salesforce)](https://jobs.lever.co/pigment/16e24656-66af-40f3-97c6-71c05cf6b1e8) |
 | MongoDB | [mongodb.com](https://mongodb.com) | Software | United States | [Senior Software Engineer, AI Framework Integrations](https://www.mongodb.com/careers/job/?gh_jid=8107301) |

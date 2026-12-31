@@ -1,6 +1,6 @@
 # Companies that use ElevenLabs
 
-We found 139 companies that use ElevenLabs. Here are 50 of them, collected on 29 December 2026.
+We found 139 companies that use ElevenLabs. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|

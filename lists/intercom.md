@@ -1,59 +1,59 @@
 # Companies that use Intercom
 
-We found 659 companies that use Intercom. Here are 50 of them, collected on 29 December 2026.
+We found 659 companies that use Intercom. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|
-| SupportYourApp | [supportyourapp.com](https://supportyourapp.com) | HR and staffing |  | [(Fluent English) Sales Operations Specialist, Salesforce (Remote)](https://apply.workable.com/j/114DAA2647) |
-| Pennylane SAS | [pennylane.com](https://pennylane.com) | Software | France | [Associate Team Lead Support Financial Services N2 / Chef(fe) d’équipe](https://jobs.ashbyhq.com/pennylane/b2239ac3-d415-418b-b1ec-d6839c6a0869) |
-| WPP | [wpp.com](https://wpp.com) | Software | India | [Incident Manager](https://job-boards.greenhouse.io/wpp/jobs/8875148002) |
-| Bask Health | [bask.health](https://bask.health) | Software | United States | [Customer Engineer, Merchant Platform](https://apply.workable.com/j/A1D9002B65) |
-| Verkada | [verkada.com](https://verkada.com) | Software | United States | [Backend Engineer - Intercom](https://job-boards.greenhouse.io/verkada/jobs/5328023007) |
-| Aircall.io, Inc. | [aircall.io](https://aircall.io) | Software | United States | [Sales Partnerships Manager Iberia - Contrato en Prácticas](https://job-boards.greenhouse.io/aircallioinc/jobs/4361362009) |
-| Perk | [perk.com](https://perk.com) | Hotels and travel | Spain | domain records |
-| VSC Fire & Security | [vscfire.com](https://vscfire.com) | Real estate | United States | [Fire Alarm Installation - Service Technician](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5513950008) |
-| Orisha | [orisha.com](https://orisha.com) | Software | France | [Technical Customer Support Specialist](https://careers.orisha.com/jobs/8849867-technical-customer-support-specialist) |
-| Lambda | [lambda.ai](https://lambda.ai) | Software | United States | website |
-| Titan Security Group | [titansecurity.com](https://titansecurity.com) | Construction and trades | United States | [Field Service Technician III](https://job-boards.greenhouse.io/tsg/jobs/4453673009) |
-| Preply | [preply.com](https://preply.com) | Software | Spain | domain records |
-| ZnanyLekarz | [znanylekarz.pl](https://znanylekarz.pl) | Health care | Poland | [Regional Patient Care Manager](https://jobs.ashbyhq.com/znanylekarz/d7b647f1-2b04-4999-a98b-99e028fb1bb3) |
-| Cloudbeds | [cloudbeds.com](https://cloudbeds.com) | Software | United States | [Customer Success Operations Specialist](https://job-boards.greenhouse.io/cloudbeds/jobs/4765604005) |
-| Mews | [mews.com](https://mews.com) | Software | United Kingdom | [Customer Success Manager - DACH](https://www.mews.com/en/careers/jobs/5052705101?gh_jid=5052705101) |
-| OpenGov | [opengov.com](https://opengov.com) | Software | United States | domain records |
-| Zenoti | [zenoti.com](https://zenoti.com) | Beauty and fitness | India | [Senior Gainsight Administrator](https://job-boards.greenhouse.io/zenoti/jobs/8225341003) |
-| Runware | [runware.ai](https://runware.ai) | Software | United States | [Senior Technical Support Engineer](https://apply.workable.com/j/E4ABFDF478) |
-| Legora | [legora.com](https://legora.com) | Legal | United States | [Platform Specialist - Denver](https://jobs.ashbyhq.com/legora/3a211507-00bc-4fd1-8850-bed7c9c9d86a) |
-| SignalFire | [signalfire.com](https://signalfire.com) | Banking and finance | United States | [Customer Success Manager (CSM) - VC Backed Startups](https://jobs.ashbyhq.com/SignalFire/2f470f42-f342-4978-8d34-2e8ab6f2cd46) |
-| Owner.com | [owner.com](https://owner.com) | Restaurants and food service | United States | [Manager, Tier 2 Support Operations](https://jobs.ashbyhq.com/owner/5d74b307-35d1-4ea2-8338-ad5a4619d3ec) |
-| ABC Legal Services | [abclegal.com](https://abclegal.com) | Legal | United States | [Docketly-Customer Success Manager - Technical Onboarding](https://www.abclegal.com/job-openings/job?id=8236411003&gh_jid=8236411003) |
-| Halter | [halterhq.com](https://halterhq.com) | Aerospace and defense | New Zealand | [Senior Manager - Customer Experience, APAC](https://jobs.ashbyhq.com/halter/3bdb9bf7-ab69-48f0-b349-c843a69da90b) |
-| Digital Science | [digital-science.com](https://digital-science.com) | Software | United Kingdom | [AI and Automation Specialist (12 Month Fixed-Term Contract)](https://digitalscience.pinpointhq.com/en/postings/2c91ec5f-c863-4fa0-b2ba-ffe114236da0) |
-| Render | [render.com](https://render.com) | Software | United States | [Senior Support Operations Specialist](https://jobs.ashbyhq.com/render/5748d171-9973-43d0-a970-997ebef37c73) |
-| ImagineArt | [imagine.art](https://imagine.art) | Software | Pakistan | [Customer Support Specialist](https://jobs.ashbyhq.com/imagineart/b83f0c51-c33d-45c0-be8b-90922d278191) |
-| 8am | [8am.com](https://8am.com) | Banking and finance | United States | website |
-| Fetch | [fetchpet.com](https://fetchpet.com) | Health care | United States | website |
-| Lucidya | [lucidya.com](https://lucidya.com) | Software | Saudi Arabia | [Customer Marketing & Product Marketing Knowledge Intern](https://apply.workable.com/j/11DC58DD6F) |
-| Okta | [okta.com](https://okta.com) | Software | United States | [Staff Technical Program Manager](https://www.okta.com/company/careers/job-listing/?gh_jid=8508640) |
-| EOS | [eosits.com](https://eosits.com) | IT services | United States | [Senior Physical Security Systems Service Technician](https://eosits.com/company/careers/?gh_jid=8961120002) |
-| Relativity Space | [relativityspace.com](https://relativityspace.com) | Aerospace and defense | United States | [System Administrator II](https://boards.greenhouse.io/relativity/jobs/8944931002?gh_jid=8944931002) |
-| Rockstar | [tryrockstar.com](https://tryrockstar.com) | HR and staffing | United States | [Care Concierge / Patient Intake Coordinator](https://apply.workable.com/j/94F1BF58C9) |
-| LangChain | [langchain.com](https://langchain.com) | Software | United States | [Partner and Services Operations Lead](https://jobs.ashbyhq.com/langchain/84ec39e7-d29c-4a9f-8fb3-667669a2f97f) |
-| MaintainX (An Autodesk Company) | [getmaintainx.com](https://getmaintainx.com) | Software | Canada | [Product Support Representative](https://jobs.ashbyhq.com/maintainx/7e2061da-193e-463d-92ec-f4fa5a68c6cd) |
-| Cognition | [cognition.ai](https://cognition.ai) | Software | United States | [Support Specialist, Subscriptions & Billing](https://jobs.ashbyhq.com/cognition/48e3fa1e-e7b6-4822-b501-0714187c4ebd) |
-| Glean | [glean.com](https://glean.com) | Software | United States | [Software Engineer - Support Tools](https://job-boards.greenhouse.io/gleanwork/jobs/4536272005) |
-| Side | [side.inc](https://side.inc) | Games | Portugal | [Customer support team lead: JP/EN bilingual](https://apply.workable.com/j/0D5DA4B18D) |
-| IBMC | [ibmc.id](https://ibmc.id) | HR and staffing | Indonesia | [Customer Support Representative Lead (CSR Lead)](https://apply.workable.com/j/AA59B16E7A) |
-| NAFFCO | [naffco.com](https://naffco.com) | Manufacturing | United Arab Emirates | [Site Supervisor – Security Solutions](https://naffco.teamtailor.com/jobs/8029897-site-supervisor-security-solutions) |
-| Peec AI | [peec.ai](https://peec.ai) | Software | Germany | [Customer Education](https://jobs.ashbyhq.com/peec/aa93d3f7-4a60-42fe-b041-7a97b24450a4) |
-| Higgsfield | [higgsfield.ai](https://higgsfield.ai) | Software | United States | [Customer Support Representative](https://jobs.ashbyhq.com/higgsfieldai/fbae7a57-1a0b-4e04-8a24-54258f7845a9) |
-| ELITS | [elits.com](https://elits.com) | Consulting and services | Canada | website |
-| TRM Labs | [trmlabs.com](https://trmlabs.com) | Crypto | United States | [Customer Experience Specialist](https://jobs.ashbyhq.com/trm-labs/5ed7dee9-4477-4045-87d5-14f0dbf6c5d9) |
-| Tandem Health | [tandemhealth.ai](https://tandemhealth.ai) | Health care | Sweden | [Medical Operations - Norway](https://jobs.ashbyhq.com/tandem-health/50afa5f0-36a3-4c51-9e10-35dc0d769526) |
-| Clay Labs | [clay.com](https://clay.com) | Software | United States | [Growth Strategist, Enterprise (Deployment Strategist)](https://jobs.ashbyhq.com/claylabs/c78e8cfd-51f2-4450-be13-bfa02f6d9259) |
-| Chowbus | [chowbus.com](https://chowbus.com) | Restaurants and food service | United States | [Director, Support Operations & Customer Experience](https://job-boards.greenhouse.io/chowbus/jobs/8234886003) |
-| Funding Societies Modalku Group | [fundingsocieties.com](https://fundingsocieties.com) | Banking and finance | Malaysia | [Assistant Manager, Client Experience](https://apply.workable.com/j/5977ECEC60) |
-| PrizePicks | [prizepicks.com](https://prizepicks.com) | Software | United States | website |
-| EquipmentShare | [equipmentshare.com](https://equipmentshare.com) | Construction and trades | United States | website |
+| Amenitiz | [amenitiz.com](https://amenitiz.com) | Hotels and travel | Spain | [Customer Onboarding Specialist - Italian and Spanish Market](https://jobs.ashbyhq.com/amenitiz/f9705f39-65b4-474c-96bf-4dcadbcc174a), website, domain records |
+| Jamf | [jamf.com](https://jamf.com) | Media and entertainment | United States | [Technical Support Engineer, APAC](https://www.jamf.com/about/careers/jobs/?gh_jid=6299950004&gh_jid=6299950004), website, domain records |
+| Heidi | [heidihealth.com](https://heidihealth.com) | Software | Australia | [Support Operations Specialist](https://jobs.ashbyhq.com/heidihealth.com.au/5261f935-e628-4dc5-8fcf-842f30d1a650), website, domain records |
+| Healthtech-1 | [healthtech1.uk](https://healthtech1.uk) | Health care | United Kingdom | [Support Specialist](https://jobs.ashbyhq.com/Healthtech-1/d692c129-415f-4a1a-bde7-663c1a844649), website, domain records |
+| Aircall.io, Inc. | [aircall.io](https://aircall.io) | Software | United States | [Sales Partnerships Manager Iberia - Contrato en Prácticas](https://job-boards.greenhouse.io/aircallioinc/jobs/4361362009), website |
+| Owner.com | [owner.com](https://owner.com) | Restaurants and food service | United States | [Manager, Tier 2 Support Operations](https://jobs.ashbyhq.com/owner/5d74b307-35d1-4ea2-8338-ad5a4619d3ec), website |
+| ImagineArt | [imagine.art](https://imagine.art) | Software | Pakistan | [Customer Support Specialist](https://jobs.ashbyhq.com/imagineart/b83f0c51-c33d-45c0-be8b-90922d278191), domain records |
+| MaintainX (An Autodesk Company) | [getmaintainx.com](https://getmaintainx.com) | Software | Canada | [Product Support Representative](https://jobs.ashbyhq.com/maintainx/7e2061da-193e-463d-92ec-f4fa5a68c6cd), website |
+| Clay Labs | [clay.com](https://clay.com) | Software | United States | [Growth Strategist, Enterprise (Deployment Strategist)](https://jobs.ashbyhq.com/claylabs/c78e8cfd-51f2-4450-be13-bfa02f6d9259), domain records |
+| Chowbus | [chowbus.com](https://chowbus.com) | Restaurants and food service | United States | [Director, Support Operations & Customer Experience](https://job-boards.greenhouse.io/chowbus/jobs/8234886003), website |
+| Funding Societies Modalku Group | [fundingsocieties.com](https://fundingsocieties.com) | Banking and finance | Malaysia | [Assistant Manager, Client Experience](https://apply.workable.com/j/5977ECEC60), website |
+| Procare Solutions | [procaresoftware.com](https://procaresoftware.com) | Software | United States | [Manager, Customer Support & Automation - Playground](https://job-boards.greenhouse.io/procaresolutions/jobs/5509117008), website |
+| Weeztix BV | [weeztix.com](https://weeztix.com) | Media and entertainment | Netherlands | [Visitor Support / Evenement industrie / Eindhoven](https://weeztix.recruitee.com/o/visitor-support-evenement-industrie-eindhoven-2), website |
+| airSlate | [airslate.com](https://airslate.com) | Software | Poland | [Senior Technical Support Speciallist](https://jobs.lever.co/airslate/06460dca-7d51-41df-908e-a0bff84f707c), domain records |
+| SearchApi | [searchapi.io](https://searchapi.io) | Software | Lithuania | [AI Loop Engineer](https://jobs.ashbyhq.com/SearchApi/49bcea08-b6b0-46c4-87c2-57f896cce7dd), website |
+| Airtame | [airtame.com](https://airtame.com) | Software | Denmark | [RevOps Engineer](https://job-boards.greenhouse.io/airtamejobs/jobs/8919079002), domain records |
+| EGYM | [egym.com](https://egym.com) | Beauty and fitness | Germany | [Customer Support Manager – Members (B2C) (m/w/d)](https://jobs.ashbyhq.com/egym/ccf179c8-8f27-4588-a84e-44d520e49d4f), domain records |
+| Vanta | [vanta.com](https://vanta.com) | Software | United States | [Knowledge Engineer, Customer Education](https://jobs.ashbyhq.com/vanta/9e485a44-b0f8-4733-ab9a-1fc46a58c90e), domain records |
+| Runna | [runna.com](https://runna.com) | Software | United Kingdom | [Senior Software Engineer I (Growth)](https://jobs.ashbyhq.com/runna/4a3eaa39-83ad-47fd-b882-88de4a15d403), website |
+| contentbird GmbH | [contentbird.io](https://contentbird.io) | Software | Germany | [Junior Business Development (BDR/SDR) im B2B Software Vertrieb (m/w/d)](https://contentbird.jobs.personio.de/job/2413892), website |
+| Mudflap | [mudflapinc.com](https://mudflapinc.com) | Logistics and transport | United States | [Customer Support Team Lead](https://jobs.ashbyhq.com/mudflap/dec93945-ed05-4c83-90b7-0ea826b9cfd2), website |
+| Whippy | [whippy.ai](https://whippy.ai) | Software | United States | [Customer Support Specialist (LATAM Only)](https://jobs.ashbyhq.com/whippy/0c2bf684-eb1e-47f4-ac27-2689f08c2803), domain records |
+| Prolific | [prolific.com](https://prolific.com) | Software | United States | website, domain records |
+| Ostrom | [ostrom.de](https://ostrom.de) | Energy and utilities | Germany | website, domain records |
+| Spellbook | [spellbook.com](https://spellbook.com) | Legal | Canada | [VP, Customer Success & Support](https://jobs.ashbyhq.com/spellbook.com/a029530c-3629-4a11-8cf7-d183cf766628), website |
+| The Mobile-First Company | [themobilefirstcompany.com](https://themobilefirstcompany.com) | Software | Argentina | [Support & Onboarding Associate](https://jobs.ashbyhq.com/mobilefirst/5e1c22cf-3948-4a36-8bc2-be71857ae54b), domain records |
+| Boom | [boompay.app](https://boompay.app) | Real estate | United States | [Customer Support Associate](https://jobs.ashbyhq.com/Boom/4592fb37-2a28-4889-9cb9-f2e4929a8b8a), website |
+| plancraft | [plancraft.com](https://plancraft.com) | Construction and trades | Germany | [Customer Success Manager (f/m/d)](https://jobs.ashbyhq.com/plancraft/7d182c73-b43a-4964-b4b9-f9848a64d150), domain records |
+| Passionfroot | [passionfroot.me](https://passionfroot.me) | Software | United States | [Senior / Staff Product Engineer](https://jobs.ashbyhq.com/passionfroot/44933aff-3c3f-43ad-b25d-63decc6380f5), domain records |
+| Yoodli AI Roleplays | [yoodli.ai](https://yoodli.ai) | Software | United States | [Director, Revenue Strategy & Operations](https://job-boards.greenhouse.io/yoodliinc/jobs/4379554009), domain records |
+| Lupa Pets | [lupapets.com](https://lupapets.com) | Software | United Kingdom | [Customer Success Manager](https://jobs.ashbyhq.com/lupapets/2d7b5130-aed5-4006-8531-9bcf18c8e843), domain records |
+| Hauler Hero Inc. | [haulerhero.com](https://haulerhero.com) | Software | Argentina | [Multimedia Designer — LATAM Contractor](https://jobs.ashbyhq.com/hauler-hero/b6e07fa5-07f9-4e80-922f-fef7535ee8ac), website |
+| Inforcer | [inforcer.com](https://inforcer.com) | Software | United Kingdom | [Product Support Specialist - UK](https://inforcer.teamtailor.com/jobs/8726283-product-support-specialist-uk), domain records |
+| Spark Advisors | [sparkadvisors.com](https://sparkadvisors.com) | Insurance | United States | [Sr. Business Systems Analyst](https://job-boards.greenhouse.io/sparkadvisors/jobs/4886695008), domain records |
+| HoneyBook | [honeybook.com](https://honeybook.com) | Software | Israel | [Senior Data Engineer (Temporary)](https://jobs.ashbyhq.com/honeybook/63d5decc-6ba8-414b-8bc7-db5adbfc09e9), website |
+| Fanvue | [fanvue.com](https://fanvue.com) | Software | United Kingdom | [Trust & Safety Specialist](https://jobs.ashbyhq.com/fanvue.com/aaa1ef97-6d8f-42a7-a963-8c62fa4a3353), domain records |
+| Orderful | [orderful.com](https://orderful.com) | Software | United States | [Product Support Engineer](https://jobs.ashbyhq.com/orderful/86aeee8c-0402-405c-ae19-a66b17984738), domain records |
+| Fellow Insights Inc. | [fellow.ai](https://fellow.ai) | Media and entertainment | Canada | [Enterprise Customer Success Manager](https://jobs.ashbyhq.com/fellowai/f9cebc8d-9d3e-4b18-ae03-36265d6edcbb), website |
+| reev Croatia d.o.o. | [reev.com](https://reev.com) | Software | Germany | [Customer Support Specialist (all genders)](https://reev.jobs.personio.de/job/2887086), domain records |
+| Freed | [getfreed.ai](https://getfreed.ai) | Software | United States | [GTM Engineer](https://jobs.ashbyhq.com/freed/98bebab7-e2a7-4fe1-ba34-191c04164793), domain records |
+| Granum | [granum.com](https://granum.com) | Construction and trades | Canada | [Customer Support Specialist](https://job-boards.greenhouse.io/granum/jobs/8972249002), website |
+| Workyard | [workyard.com](https://workyard.com) | Software | United States | [Scaled Customer Success Manager](https://jobs.ashbyhq.com/workyard/4c364403-0c38-46ba-92ae-ead9c5471ec0), website |
+| Tapcart Inc. | [tapcart.com](https://tapcart.com) | Software | United States | [Technical Support Representative — APAC](https://jobs.ashbyhq.com/tapcart/a1f345a5-8b0b-4a3a-b8f8-916108e19444), domain records |
+| Medely | [medely.com](https://medely.com) | Health care | United States | [Associate Customer Success Manager](https://jobs.ashbyhq.com/medely/3787792c-5139-46f0-861b-e944ae095ae7), website |
+| Timify | [timify.com](https://timify.com) | Software | Germany | [Junior Marketing Manager (m/w/d) – B2B SaaS](https://timify.jobs.personio.de/job/2946926), website |
+| ApprovalMax | [approvalmax.com](https://approvalmax.com) | Software | United Kingdom | [Revenue Operations Specialist](https://approvalmax.teamtailor.com/jobs/8648921-revenue-operations-specialist), domain records |
+| april | [getapril.com](https://getapril.com) | Software | United States | website, domain records |
+| autarc | [autarc.energy](https://autarc.energy) | Software | Germany | website, domain records |
+| Lyrebird Health | [lyrebirdhealth.com](https://lyrebirdhealth.com) | Health care | Australia | website, domain records |
+| Perch Mortgage Brokerage | [myperch.io](https://myperch.io) | Banking and finance | Canada | website, domain records |
 
 [See more of them, with open jobs and filters](https://listapal.pages.dev/companies-using/intercom)
 

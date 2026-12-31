@@ -1,6 +1,6 @@
 # Companies that use Attio
 
-We found 101 companies that use Attio. Here are 50 of them, collected on 29 December 2026.
+We found 101 companies that use Attio. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|

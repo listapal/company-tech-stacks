@@ -1,22 +1,43 @@
 # Companies that use NetSuite
 
-We found 1,380 companies that use NetSuite. Here are 50 of them, collected on 29 December 2026.
+We found 1,380 companies that use NetSuite. Here are 50 of them, the surest first, collected on 29 December 2026.
 
 | Company | Website | Industry | Country | Seen in |
 |---|---|---|---|---|
+| AST SpaceMobile | [ast-science.com](https://ast-science.com) | Telecom and hardware | United States | [Production Control Associate, 2nd Shift, Site 4 (Micron sub-assembly,](https://ast-science.com/company/careers/?gh_jid=4756923005), domain records |
+| CoreWeave | [coreweave.com](https://coreweave.com) | Software | United States | [Procurement Coordinator](https://coreweave.com/careers/job?4739044006&board=coreweave&gh_jid=4739044006), domain records |
+| IRIS | [iris.co.uk](https://iris.co.uk) | Software | United Kingdom | [Senior Credit & Collections Advisor](https://jobs.ashbyhq.com/irissoftwaregroup/f2edd72e-bbea-4954-a81b-5585290a14dc), domain records |
+| Saildrone | [saildrone.com](https://saildrone.com) | Aerospace and defense | United States | [Fleet Service Coordinator](https://www.saildrone.com/careers/available-jobs?gh_jid=4524294009), domain records |
+| Momentum | [momentum.com](https://momentum.com) | Banking and finance | United States | [Indirect Tax Lead](https://job-boards.greenhouse.io/momentumcompany3/jobs/8921973002), domain records |
+| Figure | [figure.ai](https://figure.ai) | Manufacturing | United States | [Warehouse Manager](https://job-boards.greenhouse.io/figureai/jobs/4729228006), domain records |
+| Zeta Global | [zetaglobal.com](https://zetaglobal.com) | Software | United States | [Assistant Manager - GL Accounting](https://job-boards.greenhouse.io/zetaglobal/jobs/6148637004), domain records |
+| Deliveroo | [deliveroo.co.uk](https://deliveroo.co.uk) | Health care | United Kingdom | [VAT Compliance Manager](https://job-boards.greenhouse.io/deliveroo/jobs/8445313), domain records |
+| Braze | [braze.com](https://braze.com) | Software | United States | [Financial Systems Administrator](https://job-boards.greenhouse.io/braze/jobs/8395804), domain records |
+| Dexterra | [dexterra.com](https://dexterra.com) | Consulting and services | Canada | [Senior Financial Systems Administrator (NetSuite & OneStream)](https://jobs.smartrecruiters.com/Dexterra/744000154733529), domain records |
+| Anthesis Group | [anthesisgroup.com](https://anthesisgroup.com) | Consulting and services | Philippines | [Senior PowerBI Developer](https://anthesisgroup.pinpointhq.com/en/postings/2c996cbe-451b-451c-82b6-d7bc248ba6e6), domain records |
+| Journey | [journey.world](https://journey.world) | Manufacturing | United Kingdom | [Producer](https://job-boards.greenhouse.io/journey/jobs/5326018007), domain records |
+| Osmo | [osmo.ai](https://osmo.ai) | Manufacturing | United States | [Director of FP&A](https://jobs.ashbyhq.com/osmo/f0d9cc63-4c4d-44ae-bd8a-0a21d43103a7), domain records |
+| Sitecore | [sitecore.com](https://sitecore.com) | Software | United States | [Senior Accountant](https://jobs.ashbyhq.com/sitecore/48e66f93-db7c-4679-b875-523a10532e58), domain records |
+| Hourglass Cosmetics | [hourglasscosmetics.com](https://hourglasscosmetics.com) | Beauty and fitness | United States | [Assistant Manager, Sustainability](https://www.hourglasscosmetics.com/pages/careers?gh_jid=8996305002), domain records |
+| Amylyx Pharmaceuticals | [amylyx.com](https://amylyx.com) | Biotech and pharma | United States | [Senior Systems Analyst, Data Operations](https://job-boards.greenhouse.io/amylyx/jobs/6252798004), domain records |
+| Schrödinger | [schrodinger.com](https://schrodinger.com) | Software | United States | [Senior Enterprise Applications Engineer](https://job-boards.greenhouse.io/schrdinger/jobs/8031062003), domain records |
+| First Due | [firstdue.com](https://firstdue.com) | Software | United States | [Revenue Accountant](https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4548126009), domain records |
+| Hi Marley | [himarley.com](https://himarley.com) | Insurance | United States | [Staff Accountant](https://www.himarley.com/company/careers/openings/8223850003?gh_jid=8223850003), domain records |
+| AOTI | [aotinc.net](https://aotinc.net) | Health care | United States | [Warehouse & Logistics Associate](https://job-boards.greenhouse.io/aoti/jobs/4559136009), domain records |
+| Thrive Market | [thrivemarket.com](https://thrivemarket.com) | Consumer goods | United States | [Finance Manager – Merchandise](https://thrivemarketjobs.com/job_posting.html?id=4507420009&gh_jid=4507420009), domain records |
+| Achievers | [achievers.com](https://achievers.com) | Software | Canada | [Senior Accountant](https://jobs.lever.co/achievers/f4c605f3-6148-43af-8644-c53792748f4c), domain records |
+| Rare Parts, Inc. | [rareparts.com](https://rareparts.com) | Manufacturing | United States | [Production Machinist](https://rareparts.recruitee.com/o/production-machinist), domain records |
 | MongoDB | [mongodb.com](https://mongodb.com) | Software | United States | [Manager, Financial Reporting & Technical Accounting](https://www.mongodb.com/careers/job/?gh_jid=8477753) |
 | Everpure | [purestorage.com](https://purestorage.com) | Software | United States | [Senior Manager, Distribution Operations](https://job-boards.greenhouse.io/purestorage/jobs/8463309) |
-| AST SpaceMobile | [ast-science.com](https://ast-science.com) | Telecom and hardware | United States | [Production Control Associate, 2nd Shift, Site 4 (Micron sub-assembly,](https://ast-science.com/company/careers/?gh_jid=4756923005) |
 | Ramp | [ramp.com](https://ramp.com) | Software | United States | [Senior Revenue Accountant](https://jobs.ashbyhq.com/ramp/7ddb6d79-41e5-42f7-8e07-c4efe69d4be0) |
 | Canonical | [canonical.com](https://canonical.com) | Software |  | [Group Financial Controller](https://job-boards.greenhouse.io/canonical/jobs/7962419) |
-| CoreWeave | [coreweave.com](https://coreweave.com) | Software | United States | [Procurement Coordinator](https://coreweave.com/careers/job?4739044006&board=coreweave&gh_jid=4739044006) |
 | Monks | [monks.com](https://monks.com) | Software | United States | [Payroll Analyst](https://www.monks.com/careers/6292115004/job?gh_jid=6292115004) |
 | CesiumAstro | [cesiumastro.com](https://cesiumastro.com) | Software | United States | [Senior Quality Engineer](https://jobs.lever.co/CesiumAstro/fa1aa674-61fd-4538-8cd6-9d2719f79f50) |
 | Palantir Technologies | [palantir.com](https://palantir.com) | Software | United States | [International Accounting Senior Manager](https://jobs.lever.co/palantir/58d70cd6-362a-42e8-bf89-3feb9025c0d3) |
 | MaintainX (An Autodesk Company) | [getmaintainx.com](https://getmaintainx.com) | Software | Canada | [Integrations Developer](https://jobs.ashbyhq.com/maintainx/bae5436d-4291-4f8a-9335-99f044629f8b) |
 | Valsoft Corporation | [aspiresoftware.com](https://aspiresoftware.com) | Software | Canada | [FP&A Manager](https://apply.workable.com/j/3E039C8F36) |
-| Stripe | [stripe.com](https://stripe.com) | Banking and finance | United States | [Specialist Solutions Architect, Billing](https://stripe.com/jobs/search?gh_jid=8146604) |
 | Lambda | [lambda.ai](https://lambda.ai) | Software | United States | [Staff Software Engineer - Billing & Commerce](https://jobs.ashbyhq.com/Lambda/3b85e51c-2e57-4201-9d23-d151b4db6058) |
+| Stripe | [stripe.com](https://stripe.com) | Banking and finance | United States | [Specialist Solutions Architect, Billing](https://stripe.com/jobs/search?gh_jid=8146604) |
 | Databricks | [databricks.com](https://databricks.com) | Software | United States | [Workday Integration Developer](https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002) |
 | Brex | [brex.com](https://brex.com) | Software | United States | [Procurement Operations Manager](https://www.brex.com/careers/8995881002?gh_jid=8995881002) |
 | Applied Intuition | [appliedintuition.com](https://appliedintuition.com) | Construction and trades | United States | [Hardware Integration Engineer, Build](https://jobs.ashbyhq.com/applied/1ff4c3fe-e7a2-47fe-b7c1-7ab42bc16bfb) |
@@ -33,27 +54,6 @@ We found 1,380 companies that use NetSuite. Here are 50 of them, collected on 29
 | Fanatics Commerce | [fanatics.com](https://fanatics.com) | Consumer goods | United States | [AR Sr Collections Analyst](https://job-boards.greenhouse.io/fanaticscommerce/jobs/4513400009) |
 | ŌURA | [ouraring.com](https://ouraring.com) | Beauty and fitness | United States | [Manager, Deal Desk](https://job-boards.greenhouse.io/oura/jobs/4560842009) |
 | Airwallex | [airwallex.com](https://airwallex.com) | Software | United States | [Senior Solutions Engineer (SG)](https://jobs.ashbyhq.com/airwallex/13e7b414-e2f1-4d9d-b162-80eb7d5c18aa) |
-| Nebius | [nebius.com](https://nebius.com) | Software | United States | [Logistics Planning Specialist](https://careers.nebius.com/?gh_jid=5032878101) |
-| JFrog | [jfrog.com](https://jfrog.com) | Software | United States | [Director of Product Management - Business Applications](https://join.jfrog.com/job/?job=8438841&gh_jid=8438841) |
-| Okta | [okta.com](https://okta.com) | Software | United States | [Senior Software Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8441027) |
-| Flexport | [flexport.com](https://flexport.com) | Logistics and transport | United States | [Accounts Receivable Collections Analyst](https://job-boards.greenhouse.io/flexport/jobs/8394473) |
-| Klaviyo | [klaviyo.com](https://klaviyo.com) | Software | United States | [Senior Internal IT Auditor](https://www.klaviyo.com/careers/jobs/8037178003?gh_jid=8037178003) |
-| WPP | [wpp.com](https://wpp.com) | Software | India | [Manager - Property Finance](https://job-boards.greenhouse.io/wpp/jobs/8869923002) |
-| ION | [iongroup.com](https://iongroup.com) | Software | United States | [AP Analyst - Noida](https://jobs.lever.co/ion/8ec76e91-51e1-4835-8e9d-88e3985e8da9) |
-| Brillio | [brillio.com](https://brillio.com) | Software | India | [Analyst, Finance - R01570504](https://jobs.lever.co/brillio-2/7758fcd8-fb0f-4cf2-85f0-8eeb59d53a6b) |
-| Navan | [navan.com](https://navan.com) | Hotels and travel | United States | [Enterprise Launch Manager](https://navan.com/careers/openings?gh_jid=8465528) |
-| Pigment | [pigment.com](https://pigment.com) | Software | France | [Senior GTM Analyst](https://jobs.lever.co/pigment/43f51046-ae33-4a82-a363-f34917c89228) |
-| Vast | [vastspace.com](https://vastspace.com) | Aerospace and defense | United States | [Senior Cost Accountant](https://boards.greenhouse.io/vast/jobs/4735015006?gh_jid=4735015006) |
-| Lucid Motors | [lucidmotors.com](https://lucidmotors.com) | Automotive | United States | [Sr. Hardware Engineer (Digital-LV)](https://lucidmotors.com/careers/search/5212735007?gh_jid=5212735007) |
-| AlphaSense | [alpha-sense.com](https://alpha-sense.com) | Software | United States | [Manager of Accounting](https://job-boards.greenhouse.io/alphasense/jobs/8991025002) |
-| Charlotte Tilbury | [charlottetilbury.com](https://charlottetilbury.com) | Beauty and fitness | United States | [EMEA Inventory Control Manager](https://apply.workable.com/j/68B2BAC6AC) |
-| HighRadius | [highradius.com](https://highradius.com) | Banking and finance | India | [Forward Deployed Engineer - Amsterdam](https://www.highradius.com/about/careers-list/?gh_jid=8228441003) |
-| Scale AI | [scale.com](https://scale.com) | Software | United States | [Senior Cost Accountant](https://job-boards.greenhouse.io/scaleai/jobs/4764483005) |
-| IRIS | [iris.co.uk](https://iris.co.uk) | Software | United Kingdom | [Senior Credit & Collections Advisor](https://jobs.ashbyhq.com/irissoftwaregroup/f2edd72e-bbea-4954-a81b-5585290a14dc) |
-| Legora | [legora.com](https://legora.com) | Legal | United States | [Transactions and Consolidations Accountant](https://jobs.ashbyhq.com/legora/8f12bd02-4bf5-4a1d-b2d5-e85c033f7c1c) |
-| Re:Build Manufacturing | [rebuildmanufacturing.com](https://rebuildmanufacturing.com) | Manufacturing | United States | [Program Delivery Director](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4709258005) |
-| GitLab | [gitlab.com](https://gitlab.com) | Software | United States | [Quality Assurance Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8970804002) |
-| Harvey | [harvey.ai](https://harvey.ai) | Legal | United States | [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/9a3eefb5-fe39-40a3-a70c-62de8e7493f3) |
 
 [See more of them, with open jobs and filters](https://listapal.pages.dev/companies-using/netsuite)
 
