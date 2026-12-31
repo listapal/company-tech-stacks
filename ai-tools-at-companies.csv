@@ -1,0 +1,51 @@
+group,name,companies,any_ai_tool_pct,claude_pct,chatgpt_pct,cursor_pct
+all,All companies,20220,40.7,35.6,17.6,8.3
+industry,Software,3134,64.5,57.5,31.7,21.7
+industry,Insurance,171,51.5,46.8,18.7,7.6
+industry,Biotech and pharma,233,50.2,46.4,22.7,4.3
+industry,Banking and finance,896,50.0,44.1,25.2,11.3
+industry,Marketing and advertising,374,45.7,37.4,23.0,5.6
+industry,Telecom and hardware,190,45.3,35.3,23.2,8.9
+industry,IT services,390,44.6,38.2,14.9,5.1
+industry,Aerospace and defense,191,43.5,38.7,15.7,5.2
+industry,Retail and e-commerce,271,41.7,36.5,17.3,8.1
+industry,Real estate,307,41.7,35.8,15.3,3.6
+industry,Energy and utilities,424,40.8,35.8,12.3,3.1
+industry,Media and entertainment,286,40.6,35.0,19.2,9.8
+industry,Logistics and transport,391,38.1,33.5,15.3,7.4
+industry,Consumer goods,249,37.8,34.1,12.0,3.2
+industry,Consulting and services,458,35.6,31.0,14.4,1.7
+industry,Legal,182,35.2,29.7,15.4,4.9
+industry,Manufacturing,579,32.1,29.2,12.1,5.0
+industry,Automotive,217,31.8,27.6,10.1,5.5
+industry,Hotels and travel,320,31.6,29.1,10.6,4.1
+industry,Beauty and fitness,152,30.3,26.3,13.2,5.3
+industry,Nonprofit and public,363,29.8,26.7,11.0,4.1
+industry,Health care,1553,29.1,25.1,10.5,4.6
+industry,Education,611,28.2,23.6,12.1,4.4
+industry,Construction and trades,748,27.5,24.2,8.3,2.7
+industry,Restaurants and food service,296,21.3,19.6,5.4,2.4
+industry,HR and staffing,266,17.3,15.0,5.6,3.4
+country,India,271,51.7,46.1,24.7,18.8
+country,United Kingdom,981,51.4,46.1,22.6,11.5
+country,Spain,178,48.3,40.4,21.3,13.5
+country,Australia,168,44.6,40.5,23.2,8.9
+country,United States,10290,42.8,37.8,20.2,9.8
+country,Canada,804,42.2,37.8,18.5,9.6
+country,Germany,1845,37.3,31.5,12.7,4.0
+country,France,529,36.7,32.7,11.3,6.0
+country,Netherlands,658,32.2,26.0,9.3,2.9
+country,Sweden,497,21.1,17.5,7.4,2.8
+company size,11–50,279,44.4,39.4,15.1,10.0
+company size,51–200,554,44.6,39.9,16.4,9.4
+company size,201–500,332,55.4,48.2,27.1,16.6
+company size,"501–1,000",217,66.8,59.0,37.8,23.5
+company size,"1,001–5,000",234,58.1,48.3,37.6,23.5
+company size,"10,001+",112,48.2,38.4,21.4,6.2
+founded,Before 2000,1312,42.8,34.7,20.7,6.6
+founded,2000 to 2009,856,60.5,55.1,30.7,16.2
+founded,2010 to 2019,1602,65.0,58.7,35.1,21.7
+founded,2020 or later,742,59.2,52.0,26.3,18.2
+email system,Google Workspace,8030,50.7,45.3,22.9,14.6
+email system,Microsoft 365,10594,36.6,31.5,15.2,4.3
+email system,Other or unknown,1596,17.2,13.4,7.3,3.3
